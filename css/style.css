@@ -1,0 +1,225 @@
+ .home{
+    height: 100vh;
+    width: 100%;
+    background-image: url(imegs/drew-coffman-1872.jpg);
+    background-size: 100% 100%;
+
+ }
+*{
+   box-sizing: border-box;
+}
+
+ .nav{
+  
+    padding: 0 30px;
+ }
+ bady{
+   margin: 0;
+ }
+ .nav .log ,.nav .nav-links{
+    display: inline-block;
+    vertical-align: middle;
+
+ }
+  .nav .log{
+    width: 12%;
+  }
+  .nav .log img{
+    width:100% ;
+  }
+  .nav .nav-links{
+    width: 82%;
+  
+     text-align: end;
+ }
+ 
+ .nav .nav-links .nav-link {
+     display: inline-block;
+     font-size: 18px;
+    margin-left: 30px;
+  
+ }
+  .nav .nav-links .nav-link a{
+    text-decoration: none ;
+    color: aliceblue;
+  }
+
+.homecontent{
+    text-align: center;
+    margin: 99px;
+    color: white;
+   
+}
+.homecontent p{
+    font-size: 18px;
+} 
+.homecontent h1{
+    font-size: 50px;
+}
+.btn1{
+   border-radius:10px ;
+   border: solid 1px white;
+   font-size: 18px;
+   color: white;
+   padding:15px ;
+   background-color: #8e7754;
+     margin-top: 28px;
+}
+.btn2{
+    border-radius:10px ;
+   border: solid 1px white;
+   font-size: 18px;
+   color: white;
+   padding:15px ;
+   background: transparent; 
+   margin-top: 28px;
+}
+  .scroll{
+   width: 35px;
+   height: 50px;
+   border-radius: 40%;
+   border: 2px solid white;
+    margin: auto;
+    margin-top: 50px;
+  }
+ /* about */
+ #icons li .icon {
+width:20px;
+    height: 20px;
+    border: solid 2px white ;
+    border-radius: 50%;
+    background-color: aliceblue;
+ }
+ #icons li div {
+    display: inline-block;
+    vertical-align: top;
+ }
+ #icons li{
+    list-style: none;
+   margin-top: 10px;
+ }
+  #icons li .icon img{
+    width: 90%;
+  }
+ .about img{
+    width: 50%;
+ }
+ .aboutcontact{
+    width: 40%;
+    float: right;
+    
+ }
+ .container{
+    width: 80%;
+   margin: auto;
+   margin-top: 55px;
+ }
+ /* end  about */
+
+ /* start location */
+ .container{
+   width: 80%;
+   margin: auto;
+   margin-top:25% ;
+ }
+ .location-text{
+   width: 40%;
+   float: left;
+ }
+ .location-img{
+   width: 50%;
+   float: right;
+ }
+ .BG{
+   background-color:#f8f8f8;
+ }
+ 
+.clear-fix::after{
+   clear: both;
+   display: table;
+   content: "";
+ }
+ 
+ /* end location */
+ /* start baking */
+ .baking{
+   text-align: center;
+ }
+ .baking .item{
+   width: 30%;
+   float: left;
+   padding: 10px;
+ }
+ .baking .item img{
+   width: 100%;
+}
+ .heading{
+   margin-bottom: 50px;
+}
+.container{
+   width: 80%;
+   margin-top: 20px;
+   margin: auto;
+}
+.clr{
+   clear: both;
+}
+
+ 
+ /* end baking */
+ /* start contact infomation */
+ #icons li{
+   list-style: none;
+ }
+ #icons li div{
+   display: inline-block;
+   vertical-align: top;
+ }
+ #icons li .icon{
+   width: 50px;
+   height: 50px;
+   border: #8e7754 solid 2px;
+   border-radius:50% ;
+
+ }
+  .location-text{
+   width: 50%;
+   float: left;
+  }
+  .location-map{
+   float: right;
+   width: 50%;
+  }
+  .clr{
+   clear: both;
+  } .BG{
+   background-color:#f8f8f8;
+ }
+
+ /* end contact information */
+ /* start  footer */
+
+ 
+ .footer-item{
+width: 25%;
+float: left;
+}
+  .footer{
+   background-color: #403D38;
+   padding: 80px 0;
+   color: #5f5E5A;
+  }
+  .footer h2{
+   color: white;
+   margin-bottom: 10px;
+  }
+  .footer-bg{
+   background-image: url(imegs/contact-details-map.png);
+   background-repeat: no-repeat;
+  }
+ 
+  
+
+ /* end footer */
+ 
+
